@@ -73,7 +73,3 @@ DB_PASSWORD=your_database_password
 
 - Patient and result data is personal health data. The seeders create sample records for local use only; do not load real patient records into a development or demo database.
 - This project runs on Laravel 8. Upgrading to a newer Laravel release would need a planned migration.
-
-## License
-
-Not specified.
